@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head><title>Student Dashboard</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+  <h1>Student Dashboard</h1>
+  <a href="{{ url_for('predict') }}">Prediction Module</a> |
+  <a href="{{ url_for('logout') }}">Logout</a>
+  <h2>Students</h2>
+  <table border="1">
+    <tr><th>ID</th><th>Name</th><th>Sport</th><th>Attendance</th><th>Assignment</th><th>Quiz</th><th>Practical</th></tr>
+    {% for s in students %}
+      <tr><td>{{ s.id }}</td><td>{{ s.name }}</td><td>{{ s.sport }}</td><td>{{ s.attendance_rate }}</td><td>{{ s.assignment_score }}</td><td>{{ s.quiz_score }}</td><td>{{ s.practical_score }}</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

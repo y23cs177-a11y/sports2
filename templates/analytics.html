@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head><title>Analytics Dashboard</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+  <h1>Analytics Dashboard</h1>
+  <a href="{{ url_for('admin_dashboard') }}">Back to Admin</a>
+
+  <h2>Prediction Module</h2>
+  <form method="post" action="{{ url_for('predict') }}">
+    <label>Student
+      <select name="student_id">
+        {% for s in students %}
+          <option value="{{ s.id }}">{{ s.name }} ({{ s.student_code }})</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button type="submit">Predict</button>
+  </form>
+
+  {% if message %}
+    <p><strong>{{ message }}</strong></p>
+  {% endif %}
+  {% if recommendation %}
+    <p>Recommendation: {{ recommendation }}</p>
+  {% endif %}
+
+  {% if metrics %}
+    <h2>Metrics</h2>
+    <ul>
+      {% for key, value in metrics.items() %}
+        <li>{{ key }}: {{ value }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  <h2>Charts</h2>
+  <div>
+    <img src="{{ url_for('static', filename='images/figure2_confusion_matrix.png') }}" alt="Confusion Matrix" width="420">
+    <img src="{{ url_for('static', filename='images/figure3_decision_tree.png') }}" alt="Decision Tree" width="420">
+    <img src="{{ url_for('static', filename='images/figure4_feature_importance.png') }}" alt="Feature Importance" width="420">
+    <img src="{{ url_for('static', filename='images/figure5_model_comparison.png') }}" alt="Model Comparison" width="420">
+    <img src="{{ url_for('static', filename='images/figure6_pruning_path.png') }}" alt="Pruning Path" width="420">
+    <img src="{{ url_for('static', filename='images/figure7_roc_curve.png') }}" alt="ROC Curve" width="420">
+  </div>
+</body>
+</html>

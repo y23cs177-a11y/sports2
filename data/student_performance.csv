@@ -1,0 +1,21 @@
+student_id,student_name,attendance_rate,assignment_score,quiz_score,practical_score,sport,student_level
+1,Aarav Patel,88,81,79,84,Athletics,Undergraduate
+2,Noah Martinez,61,59,55,60,Swimming,Undergraduate
+3,Emma Johnson,93,90,86,92,Tennis,Undergraduate
+4,Lucas Brown,72,68,66,70,Football,Postgraduate
+5,Sophia Davis,85,88,83,86,Basketball,Undergraduate
+6,Mason Wilson,54,57,49,51,Swimming,Postgraduate
+7,Olivia Moore,91,94,90,95,Athletics,Postgraduate
+8,Ethan Taylor,67,64,61,63,Football,Undergraduate
+9,Ava Anderson,78,76,74,80,Tennis,Postgraduate
+10,James Thomas,82,79,77,81,Basketball,Undergraduate
+11,Mia Jackson,89,87,85,90,Athletics,Undergraduate
+12,Benjamin White,58,60,56,57,Swimming,Undergraduate
+13,Charlotte Harris,95,96,93,97,Tennis,Postgraduate
+14,Henry Martin,74,71,69,73,Football,Postgraduate
+15,Amelia Thompson,87,89,84,88,Basketball,Undergraduate
+16,Alexander Garcia,63,62,58,61,Swimming,Postgraduate
+17,Harper Martinez,92,91,89,94,Athletics,Postgraduate
+18,Michael Robinson,69,66,64,68,Football,Undergraduate
+19,Evelyn Clark,80,82,78,83,Tennis,Undergraduate
+20,Daniel Rodriguez,57,55,53,56,Basketball,Postgraduate

@@ -1,0 +1,13 @@
+feature,importance
+composite_fitness_score,1.0
+attendance_rate,0.0
+assignment_score,0.0
+quiz_score,0.0
+practical_score,0.0
+sport_Athletics,0.0
+sport_Basketball,0.0
+sport_Football,0.0
+sport_Swimming,0.0
+sport_Tennis,0.0
+student_level_Postgraduate,0.0
+student_level_Undergraduate,0.0
