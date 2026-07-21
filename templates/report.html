@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+<head><title>Reports</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+  <h1>Reports</h1>
+  <ul>
+    <li><a href="{{ url_for('export_pdf_report') }}">Download PDF Report</a></li>
+    <li><a href="{{ url_for('export_excel_report') }}">Download Excel Report</a></li>
+  </ul>
+</body>
+</html>

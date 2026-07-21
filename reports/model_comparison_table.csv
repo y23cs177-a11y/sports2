@@ -1,0 +1,16 @@
+model,metric,value
+CART,accuracy,1.0
+CART,precision,1.0
+CART,recall,1.0
+CART,f1,1.0
+CART,roc_auc,1.0
+Random Forest,accuracy,1.0
+Random Forest,precision,1.0
+Random Forest,recall,1.0
+Random Forest,f1,1.0
+Random Forest,roc_auc,1.0
+XGBoost,accuracy,0.8
+XGBoost,precision,0.5
+XGBoost,recall,1.0
+XGBoost,f1,0.6666666666666666
+XGBoost,roc_auc,0.875

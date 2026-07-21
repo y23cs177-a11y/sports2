@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 20px; background: #f8fafc; color: #0f172a; }
+.container { max-width: 480px; margin: auto; padding: 20px; border-radius: 8px; background: #fff; }
+label { display: block; margin-bottom: 10px; }
+input, select, button { margin: 4px 0; padding: 8px; }
+.error { color: #dc2626; }
+table { border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 6px 10px; }

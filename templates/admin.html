@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head><title>Admin Dashboard</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+  <h1>Admin Dashboard</h1>
+  <p>Students: {{ student_count }} | Courses: {{ course_count }} | Instructors: {{ instructor_count }}</p>
+  <a href="{{ url_for('analytics_dashboard') }}">Analytics Dashboard</a> |
+  <a href="{{ url_for('export_pdf_report') }}">PDF Report</a> |
+  <a href="{{ url_for('export_excel_report') }}">Excel Report</a> |
+  <a href="{{ url_for('logout') }}">Logout</a>
+
+  <h2>Create Course</h2>
+  <form method="post" action="{{ url_for('create_course') }}">
+    <input name="code" placeholder="Code" required>
+    <input name="title" placeholder="Title" required>
+    <input type="number" name="credit_hours" placeholder="Credits" required>
+    <input type="number" name="instructor_id" placeholder="Instructor ID" required>
+    <button type="submit">Create</button>
+  </form>
+
+  <h2>Create Student</h2>
+  <form method="post" action="{{ url_for('create_student') }}">
+    <input name="student_code" placeholder="Student Code" required>
+    <input name="name" placeholder="Name" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <input name="level" placeholder="Level" required>
+    <input name="sport" placeholder="Sport" required>
+    <input name="attendance_rate" type="number" step="0.1" placeholder="Attendance" required>
+    <input name="assignment_score" type="number" step="0.1" placeholder="Assignment" required>
+    <input name="quiz_score" type="number" step="0.1" placeholder="Quiz" required>
+    <input name="practical_score" type="number" step="0.1" placeholder="Practical" required>
+    <button type="submit">Create</button>
+  </form>
+
+  <h2>Student Management</h2>
+  <table border="1">
+    <tr><th>ID</th><th>Code</th><th>Name</th><th>Email</th><th>Sport</th><th>Level</th></tr>
+    {% for s in students %}
+      <tr><td>{{ s.id }}</td><td>{{ s.student_code }}</td><td>{{ s.name }}</td><td>{{ s.email }}</td><td>{{ s.sport }}</td><td>{{ s.level }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>Course Management</h2>
+  <table border="1">
+    <tr><th>ID</th><th>Code</th><th>Title</th><th>Credits</th><th>Instructor ID</th></tr>
+    {% for c in courses %}
+      <tr><td>{{ c.id }}</td><td>{{ c.code }}</td><td>{{ c.title }}</td><td>{{ c.credit_hours }}</td><td>{{ c.instructor_id }}</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
